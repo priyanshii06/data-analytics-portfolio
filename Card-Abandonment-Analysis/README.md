@@ -36,12 +36,29 @@ This project focuses on analyzing customer cart abandonment behavior in an e-com
 - Changed Mind was a commonly observed abandonment reason.
 - Discount and shipping fee patterns were compared to understand customer behavior.
 
-## 📊 Project Files
-- Excel Analysis
-- SQL Queries
-- Power BI Dashboard
-- Dashboard Screenshots
-- Dataset
+## 📂 Project Files
+
+### Dataset
+- `card_abandonment_simulated_dataset_1500 (1).csv` – Dataset
+
+### Excel
+- `card_abandonment_analysis Excel final project.xlsx` – Excel Analysis
+
+### SQL
+- `Card Abandonment Analysis.sql` – SQL Queries
+
+### Power BI
+- `Card_Abandonment_Analysis.pbix` – Power BI Dashboard
+
+### Dashboard Screenshots
+- `purchase completed analysis P1.png`
+- `Device wise Abandonment analysis P2.png`
+- `DEVICE P3.png`
+- `TRAFFIC SOURCE ANALYSIS P4.png`
+- `PRODUCT CATEGORY ANALYSIS.png`
+- `ABANDONMENT REASON ANALYSIS.png`
+- `Discount & purchase conversion analysis.png`
+- `Shipping Fee Analysis.png`
 
 ## 💡 Business Recommendations
 - Improve the checkout experience.
